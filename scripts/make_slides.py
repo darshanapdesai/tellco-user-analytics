@@ -597,7 +597,7 @@ if __name__ == "__main__":
     ap.add_argument("--figures", default="reports/figures")
     ap.add_argument("--out", default="reports/TellCo_findings.pptx")
     ap.add_argument("--author", default="Darshana Desai")
-    ap.add_argument("--dashboard-url", default="https://tellco-darshana.streamlit.app")
+    ap.add_argument("--dashboard-url", default="https://tellco-user-analytics-xscqnuqowq4gihyrzga6ba.streamlit.app")
     ap.add_argument("--repo-url", default="https://github.com/darshanapdesai/tellco-user-analytics")
     a = ap.parse_args()
     print(build(Path(a.artifacts), Path(a.figures), Path(a.out), a.author, a.dashboard_url, a.repo_url))
